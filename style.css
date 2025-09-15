@@ -1,0 +1,9 @@
+body{
+  width: 100vw;
+  height: 100vh;
+      background-image: url(https://tse1.mm.bing.net/th/id/OIP.yTG8rMowIg6nyNPdUuORIAHaEK?pid=Api&P=0&h=180);
+       display: flex;
+       flex-direction: column;
+       background-repeat: no-repeat;
+       background-size: cover;
+}
